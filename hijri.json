@@ -1,0 +1,79 @@
+{
+ "authority": "مكتب سماحة السيد السيستاني — النجف الأشرف",
+ "updated": "2026-11-30",
+ "note": "Updated automatically by a daily scheduled check; status confirmed = announced by the office.",
+ "months": [
+  {
+   "hijri": "1448-01",
+   "start": "2026-06-17",
+   "status": "table",
+   "source": "Office crescent timetable 1448 (estimate)"
+  },
+  {
+   "hijri": "1448-02",
+   "start": "2026-07-16",
+   "status": "table",
+   "source": "Office crescent timetable 1448 (estimate)"
+  },
+  {
+   "hijri": "1448-03",
+   "start": "2026-08-15",
+   "status": "table",
+   "source": "Office crescent timetable 1448 (estimate)"
+  },
+  {
+   "hijri": "1448-04",
+   "start": "2026-09-13",
+   "status": "table",
+   "source": "Office crescent timetable 1448 (estimate)"
+  },
+  {
+   "hijri": "1448-05",
+   "start": "2026-10-13",
+   "status": "confirmed",
+   "source": "INA / Shafaqna / Alsumaria report of the office announcement"
+  },
+  {
+   "hijri": "1448-06",
+   "start": "2026-11-12",
+   "status": "confirmed",
+   "source": "INA / Shafaqna / Alsumaria report of the office announcement"
+  },
+  {
+   "hijri": "1448-07",
+   "start": "2026-12-11",
+   "status": "table",
+   "source": "Office crescent timetable 1448 (estimate)"
+  },
+  {
+   "hijri": "1448-08",
+   "start": "2027-01-10",
+   "status": "table",
+   "source": "Office crescent timetable 1448 (estimate)"
+  },
+  {
+   "hijri": "1448-09",
+   "start": "2027-02-09",
+   "status": "table",
+   "source": "Office crescent timetable 1448 (estimate)"
+  },
+  {
+   "hijri": "1448-10",
+   "start": "2027-03-10",
+   "status": "table",
+   "source": "Office crescent timetable 1448 (estimate)"
+  },
+  {
+   "hijri": "1448-11",
+   "start": "2027-04-09",
+   "status": "table",
+   "source": "Office crescent timetable 1448 (estimate)"
+  },
+  {
+   "hijri": "1448-12",
+   "start": "2027-05-08",
+   "status": "table",
+   "source": "Office crescent timetable 1448 (estimate)"
+  }
+ ]
+}

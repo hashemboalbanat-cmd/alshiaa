@@ -1,0 +1,20 @@
+{
+"_about": "Direct audio stream links per supplication and reciter. links[supplicationId][reciterId] = \"https://…mp3\". Reciter ids are in src/reciters.js and src/fix14.js.",
+"links": {
+"abu-hamza": {
+"abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Abu%20Hamza%20Al%20Thumali%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
+},
+"mujir": {
+"abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Al%20Mujeer%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
+},
+"core-nudbah": {
+"abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Al%20Nodbah%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
+},
+"core-kumayl": {
+"abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20e%20Kumayl%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
+}
+},
+"_sources": {
+"abathar": "archive.org/details/duas-abather-al-halwachi"
+}
+}
