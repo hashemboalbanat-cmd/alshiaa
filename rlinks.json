@@ -1,20 +1,57 @@
 {
-"_about": "Direct audio stream links per supplication and reciter. links[supplicationId][reciterId] = \"https://…mp3\". Reciter ids are in src/reciters.js and src/fix14.js.",
-"links": {
-"abu-hamza": {
-"abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Abu%20Hamza%20Al%20Thumali%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
-},
-"mujir": {
-"abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Al%20Mujeer%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
-},
-"core-nudbah": {
-"abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Al%20Nodbah%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
-},
-"core-kumayl": {
-"abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20e%20Kumayl%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
-}
-},
-"_sources": {
-"abathar": "archive.org/details/duas-abather-al-halwachi"
-}
+ "_about": "Direct audio stream links per supplication and reciter. links[supplicationId][reciterId] = \"https://…mp3\". Reciter ids are in src/reciters.js and src/fix14.js.",
+ "links": {
+  "abu-hamza": {
+   "abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Abu%20Hamza%20Al%20Thumali%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
+  },
+  "mujir": {
+   "abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Al%20Mujeer%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3",
+   "samawati": "https://archive.org/download/samavati-dua-mujeer-fa/Samavati-Dua-Mujeer-FA.mp3"
+  },
+  "core-nudbah": {
+   "abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Al%20Nodbah%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
+  },
+  "core-kumayl": {
+   "abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20e%20Kumayl%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
+  },
+  "iftitah": {
+   "abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Al%20Iftitah%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3",
+   "fani": "https://archive.org/download/Ali_Fani-Part4-www.MahdiMouood.ir/Ali%20Fani-Doaye%20Eftetah-%5Bwww.MahdiMouood.ir%5D.mp3",
+   "farahmand": "https://archive.org/download/eftetah.-farahmand-yas-dl.com-1/eftetah.Farahmand_YasDL.com%20(1).mp3"
+  },
+  "weekly-kisa": {
+   "abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Hadith%20e%20Kisa%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3",
+   "fani": "https://archive.org/download/Ali_Fani-Part4-www.MahdiMouood.ir/Ali%20Fani-Hadise%20Kesa-%5Bwww.MahdiMouood.ir%5D.mp3"
+  },
+  "daily-sabah": {
+   "abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Sabah%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
+  },
+  "tawassul": {
+   "abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20e%20Tawassul%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
+  },
+  "daily-ashura": {
+   "fani": "https://archive.org/download/Ali_Fani-Part4-www.MahdiMouood.ir/Ali%20Fani-Ziyarate%20Ashura-%5Bwww.MahdiMouood.ir%5D.mp3",
+   "farahmand": "https://archive.org/download/Ashoora/Ashoora-Farahmand.mp3"
+  },
+  "daily-faraj": {
+   "fani": "https://archive.org/download/20240530_20240530_1944/%D8%AF%D8%B9%D8%A7%D9%8A%20%D9%81%D8%B1%D8%AC%20-%20%D8%B9%D9%84%D9%8A%20%D9%81%D8%A7%D9%86%D9%8A.mp3"
+  },
+  "daily-aminullah": {
+   "fani": "https://archive.org/download/Ali_Fani-Part3-www.MahdiMouood.ir/Ali%20Fani-Ziarate%20Aminallah-%5Bwww.MahdiMouood.ir%5D.mp3",
+   "farahmand": "https://archive.org/download/20240203_20240203_1229/%D8%B2%D9%8A%D8%A7%D8%B1%D8%AA%20%D8%A7%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D9%84%D9%87%20-%20%D9%81%D8%B1%D9%87%D9%85%D9%86%D8%AF.mp3"
+  },
+  "daily-ahd": {
+   "farahmand": "https://archive.org/download/FarahmandAhdZohur12.3gp/farahmand-ahd-zohur12.mp3"
+  },
+  "jawshan": {
+   "farahmand": "https://archive.org/download/farahmand.joshan.-kabeer/Farahmand.joshan.Kabeer.mp3"
+  }
+ },
+ "_sources": {
+  "abathar": "archive.org/details/duas-abather-al-halwachi",
+  "fani": "archive.org (Ali_Fani-Part3/Part4 items, 20240530 item)",
+  "samawati": "archive.org/details/samavati-dua-mujeer-fa",
+  "farahmand": "archive.org (Ashoora, farahmand.joshan.-kabeer, FarahmandAhdZohur12.3gp, eftetah.-farahmand, 20240203 item)"
+ },
+ "updated": "2026-12-08"
 }
