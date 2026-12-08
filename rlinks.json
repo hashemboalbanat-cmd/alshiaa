@@ -6,7 +6,8 @@
   },
   "mujir": {
    "abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Al%20Mujeer%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3",
-   "samawati": "https://archive.org/download/samavati-dua-mujeer-fa/Samavati-Dua-Mujeer-FA.mp3"
+   "samawati": "https://archive.org/download/samavati-dua-mujeer-fa/Samavati-Dua-Mujeer-FA.mp3",
+   "basim": "https://archive.org/download/Mojir-Eftetah/Mojir%20-Bassem%20Karbalaei.mp3"
   },
   "core-nudbah": {
    "abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Al%20Nodbah%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
@@ -17,14 +18,18 @@
   "iftitah": {
    "abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Al%20Iftitah%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3",
    "fani": "https://archive.org/download/Ali_Fani-Part4-www.MahdiMouood.ir/Ali%20Fani-Doaye%20Eftetah-%5Bwww.MahdiMouood.ir%5D.mp3",
-   "farahmand": "https://archive.org/download/eftetah.-farahmand-yas-dl.com-1/eftetah.Farahmand_YasDL.com%20(1).mp3"
+   "farahmand": "https://archive.org/download/eftetah.-farahmand-yas-dl.com-1/eftetah.Farahmand_YasDL.com%20(1).mp3",
+   "samawati": "https://archive.org/download/110251-143/110251_143.mp3",
+   "basim": "https://archive.org/download/dua-iftitah-basem-alkarbalayi/dua-iftitah-basem-alkarbalayi.mp3"
   },
   "weekly-kisa": {
    "abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Hadith%20e%20Kisa%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3",
-   "fani": "https://archive.org/download/Ali_Fani-Part4-www.MahdiMouood.ir/Ali%20Fani-Hadise%20Kesa-%5Bwww.MahdiMouood.ir%5D.mp3"
+   "fani": "https://archive.org/download/Ali_Fani-Part4-www.MahdiMouood.ir/Ali%20Fani-Hadise%20Kesa-%5Bwww.MahdiMouood.ir%5D.mp3",
+   "samawati": "https://archive.org/download/20240530_20240530_1819/%D8%AD%D8%AF%D9%8A%D8%AB%20%D9%83%D8%B3%D8%A7%D8%A1%20-%20%D9%85%D9%87%D8%AF%D9%8A%20%D8%B3%D9%85%D8%A7%D9%88%D8%A7%D8%AA%D9%8A.mp3"
   },
   "daily-sabah": {
-   "abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Sabah%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
+   "abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20Sabah%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3",
+   "maytham": "https://archive.org/download/128k_20230118/%D8%AF%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD_%D8%A8%D8%B5%D9%88%D8%AA_%D9%85%D9%8A%D8%AB%D9%85_%D8%A7%D9%84%D8%AA%D9%85%D8%A7%D8%B1_-_Morning_prayer(256k).mp3"
   },
   "tawassul": {
    "abathar": "https://archive.org/download/duas-abather-al-halwachi/Dua%20e%20Tawassul%20-%20Abather%20Al%20Halwachi%20-%20Dua's%20Abather%20Al%20Halwachi.mp3"
@@ -34,7 +39,8 @@
    "farahmand": "https://archive.org/download/Ashoora/Ashoora-Farahmand.mp3"
   },
   "daily-faraj": {
-   "fani": "https://archive.org/download/20240530_20240530_1944/%D8%AF%D8%B9%D8%A7%D9%8A%20%D9%81%D8%B1%D8%AC%20-%20%D8%B9%D9%84%D9%8A%20%D9%81%D8%A7%D9%86%D9%8A.mp3"
+   "fani": "https://archive.org/download/20240530_20240530_1944/%D8%AF%D8%B9%D8%A7%D9%8A%20%D9%81%D8%B1%D8%AC%20-%20%D8%B9%D9%84%D9%8A%20%D9%81%D8%A7%D9%86%D9%8A.mp3",
+   "farahmand": "https://archive.org/download/20240224_20240224_2049/%D8%AF%D8%B9%D8%A7%D9%8A%20%D9%81%D8%B1%D8%AC%20-%20%D9%85%D8%AD%D8%B3%D9%86%20%D9%81%D8%B1%D9%87%D9%85%D9%86%D8%AF.mp3"
   },
   "daily-aminullah": {
    "fani": "https://archive.org/download/Ali_Fani-Part3-www.MahdiMouood.ir/Ali%20Fani-Ziarate%20Aminallah-%5Bwww.MahdiMouood.ir%5D.mp3",
@@ -44,14 +50,37 @@
    "farahmand": "https://archive.org/download/FarahmandAhdZohur12.3gp/farahmand-ahd-zohur12.mp3"
   },
   "jawshan": {
-   "farahmand": "https://archive.org/download/farahmand.joshan.-kabeer/Farahmand.joshan.Kabeer.mp3"
+   "farahmand": "https://archive.org/download/farahmand.joshan.-kabeer/Farahmand.joshan.Kabeer.mp3",
+   "samawati": "https://archive.org/download/2797928/2797928.mp3",
+   "abathar": "https://archive.org/download/doua18/doua18.mp3"
+  },
+  "arafah": {
+   "abathar": "https://archive.org/download/doua17/doua17.mp3"
+  },
+  "fri-30": {
+   "abathar": "https://archive.org/download/doua21_202512/doua21.mp3"
+  },
+  "daily-marifa": {
+   "abathar": "https://archive.org/download/doua23/doua23.mp3"
+  },
+  "arbaeen": {
+   "abathar": "https://archive.org/download/doua25/doua25.mp3"
+  },
+  "weekly-jamia-kabira": {
+   "abathar": "https://archive.org/download/ziyara-22/ziyara-22.mp3"
+  },
+  "alqama": {
+   "hamadi": "https://archive.org/download/doua34/doua34.mp3"
   }
  },
  "_sources": {
   "abathar": "archive.org/details/duas-abather-al-halwachi",
   "fani": "archive.org (Ali_Fani-Part3/Part4 items, 20240530 item)",
   "samawati": "archive.org/details/samavati-dua-mujeer-fa",
-  "farahmand": "archive.org (Ashoora, farahmand.joshan.-kabeer, FarahmandAhdZohur12.3gp, eftetah.-farahmand, 20240203 item)"
+  "farahmand": "archive.org (Ashoora, farahmand.joshan.-kabeer, FarahmandAhdZohur12.3gp, eftetah.-farahmand, 20240203 item)",
+  "maytham": "archive.org/details/128k_20230118",
+  "basim": "archive.org (Mojir-Eftetah, dua-iftitah-basem-alkarbalayi)",
+  "hamadi": "archive.org/details/doua34"
  },
  "updated": "2026-12-08"
 }
