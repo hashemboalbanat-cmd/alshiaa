@@ -21,3 +21,35 @@ if MODE == 'explore':
         j, h = get('https://mp3quran.net/api/v3/ayat_timing/reads', True); print('MP3Q reads ACAO', h.get('Access-Control-Allow-Origin'), json.dumps(j, ensure_ascii=False)[:2500])
     except Exception as e: print('FAIL mp3q', e)
     sys.exit(0)
+# ---- build: one file per reciter, qt/<rid>.json = {"src": "mp3quran"|"qdc", "u": {surah: url} (qdc only), "t": {surah: [start ms of each ayah]}}
+QREC = {'nufais': 'ahmad-nufais/r1', 'basit': 'abdulbasit-abdulsamad/r3', 'husary': 'mahmoud-husary/r1', 'afasy': 'mishary-alafasy/r1',
+        'muaiqly': 'maher-muaiqly/r1', 'dosari': 'yasser-dosari/r1', 'minshawi': 'muhammad-minshawi/r1', 'sudais': 'abdulrahman-sudais/r1'}
+QDC = {'basit': 2, 'husary': 6, 'afasy': 7, 'minshawi': 9, 'sudais': 3, 'dosari': 97}
+reads = get('https://www.mp3quran.net/api/v3/ayat_timing/reads')
+byf = {x['folder_url'].split('/audio/')[-1].strip('/'): x for x in reads}
+os.makedirs('qt', exist_ok=True); report = {}
+want = [x for x in (os.environ.get('IDS') or '').split(',') if x] or list(QREC)
+for rid in want:
+    f = QREC[rid]; out = None
+    if f in byf and byf[f].get('soar_count', 0) >= 114:
+        rd = byf[f]['id']; t = {}; ok = True
+        for n in range(1, 115):
+            for k in range(3):
+                try: j = get(f'https://www.mp3quran.net/api/v3/ayat_timing?surah={n}&read={rd}'); break
+                except Exception as e: time.sleep(2); j = None
+            if not j: ok = False; break
+            t[n] = [[int(a['ayah']), int(a['start_time'])] for a in j]
+            if n == 1 or n == 112: print(rid, 'mp3q', n, json.dumps(j[:3])[:600])
+            time.sleep(0.15)
+        if ok: out = {'src': 'mp3quran', 'read': rd, 't': t}
+    if out is None and rid in QDC:
+        t, u = {}, {}
+        for n in range(1, 115):
+            j = get(f'https://api.qurancdn.com/api/qdc/audio/reciters/{QDC[rid]}/audio_files?chapter={n}&segments=false')['audio_files'][0]
+            u[n] = j['audio_url']; t[n] = [[int(v['verse_key'].split(':')[1]), int(v['timestamp_from'])] for v in j['verse_timings']]
+            time.sleep(0.15)
+        out = {'src': 'qdc', 'u': u, 't': t}
+    if out:
+        json.dump(out, open(f'qt/{rid}.json', 'w'), separators=(',', ':')); report[rid] = (out['src'], sum(len(v) for v in out['t'].values()))
+    else: report[rid] = None
+print('REPORT', json.dumps(report))
